@@ -24,10 +24,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
+      <body>
+        <header className="bg-amber-500 p-2 text-3xl font-bold text-white">
+          Header
+        </header>
+        <main>{children}</main>
+        <footer className="bg-amber-500 p-2 text-3xl font-bold text-white fixed bottom-0 w-full">
+          Footer
+        </footer>
       </body>
     </html>
   );
